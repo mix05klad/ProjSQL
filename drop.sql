@@ -1,0 +1,21 @@
+-- Drop tables in the correct order (from most dependent to least)
+
+-- Tables with the most foreign keys
+DROP TABLE Acts_in CASCADE CONSTRAINTS;
+DROP TABLE Directed_By CASCADE CONSTRAINTS;
+DROP TABLE Produced_By CASCADE CONSTRAINTS;
+DROP TABLE Movie_Keyword CASCADE CONSTRAINTS;
+DROP TABLE Movie_Genre CASCADE CONSTRAINTS;
+DROP TABLE Works_As CASCADE CONSTRAINTS;
+
+-- Tables that are referenced but also reference others
+DROP TABLE Role CASCADE CONSTRAINTS;
+DROP TABLE Keyword CASCADE CONSTRAINTS;
+DROP TABLE Genre CASCADE CONSTRAINTS;
+DROP TABLE ProductionCompany CASCADE CONSTRAINTS;
+DROP TABLE Contributor CASCADE CONSTRAINTS;
+DROP TABLE Movie CASCADE CONSTRAINTS;
+
+-- Base/reference tables
+DROP TABLE Profession CASCADE CONSTRAINTS;
+DROP TABLE Person CASCADE CONSTRAINTS;
